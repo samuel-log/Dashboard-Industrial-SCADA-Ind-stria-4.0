@@ -1,0 +1,97 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORPO */
+body {
+    background-color: #1f2937;
+    color: white;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* CONTAINER */
+.container {
+    width: 800px;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    color: #60a5fa;
+    margin-bottom: 20px;
+}
+
+/* PAINÉIS */
+.painel {
+    background-color: #374151;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* INPUT E SELECT */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* BOTÃO */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* MENSAGEM ERRO */
+.erro {
+    color: red;
+    font-weight: bold;
+}
+
+/* STATUS */
+.status-box,
+.sensor-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #111827;
+    border-radius: 8px;
+}
+
+/* TEMPERATURA */
+.normal {
+    color: #22c55e;
+}
+
+.alerta {
+    color: orange;
+    font-weight: bold;
+}
+
+.perigo {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* OCULTAR */
+.oculto {
+    display: none;
+}
